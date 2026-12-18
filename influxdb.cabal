@@ -81,13 +81,13 @@ library
     ViewPatterns
   ghc-options: -Wall
   build-depends:
-      base >= 4.11 && < 4.21
-    , aeson >= 0.7 && < 2.3
+      base >= 4.11 && < 4.23
+    , aeson >= 0.7 && < 2.4
     , attoparsec < 0.15
     , attoparsec-aeson >= 2.1 && < 2.3
     , bytestring >= 0.10 && < 0.13
     , clock >= 0.7 && < 0.9
-    , containers >= 0.5 && < 0.8
+    , containers >= 0.5 && < 0.9
     , foldl < 1.5
     , http-client >= 0.5 && < 0.8
     , http-types >= 0.8.6 && < 0.13
@@ -97,7 +97,7 @@ library
     , scientific >= 0.3.3 && < 0.4
     , tagged >= 0.1 && < 0.9
     , text < 2.2
-    , time >= 1.5 && < 1.15
+    , time >= 1.5 && < 1.16
     , unordered-containers < 0.3
     , vector >= 0.10 && < 0.14
   hs-source-dirs: src
@@ -108,9 +108,9 @@ test-suite doctests
   main-is:             doctests.hs
   build-depends:
       base
-    , doctest >= 0.11.3 && < 0.23
+    , doctest >= 0.11.3 && < 0.26
     , influxdb
-    , template-haskell < 2.23
+    , template-haskell < 2.25
   ghc-options: -Wall -threaded
   hs-source-dirs: tests
   default-language: Haskell2010
